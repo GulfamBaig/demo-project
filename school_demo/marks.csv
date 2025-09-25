@@ -1,0 +1,13 @@
+student_id,term,subject,marks,max_marks
+S001,Midterm,Math,78,100
+S001,Midterm,Science,85,100
+S001,Midterm,English,72,100
+S002,Midterm,Math,88,100
+S002,Midterm,Science,80,100
+S002,Midterm,English,90,100
+S003,Midterm,Math,60,100
+S003,Midterm,Science,65,100
+S003,Midterm,English,70,100
+S004,Midterm,Math,95,100
+S004,Midterm,Science,92,100
+S004,Midterm,English,90,100

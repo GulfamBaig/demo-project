@@ -1,0 +1,5 @@
+student_id,first_name,last_name,class,section,parent_name,parent_phone,username,password
+S001,Aisha,Khan,5,A,Mr. Khan,+923001112233,aisha,pwd123
+S002,Ali,Ahmed,5,A,Mr. Ahmed,+923001112234,ali,pwd123
+S003,Sara,Shah,6,B,Mr. Shah,+923001112235,sara,pwd123
+S004,Ahmad,Raza,7,A,Mr. Raza,+923001112236,ahmad,pwd123
